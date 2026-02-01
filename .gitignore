@@ -1,0 +1,41 @@
+# Dependencies
+/node_modules
+/.pnp
+.pnp.js
+
+# Production
+/dist
+/build
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+/venv
+/.venv
+
+# Environment / Secrets
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Cine-AI Specific
+/backend/temp_assets
+/temp_assets
+*.mp4
+*.gif
+*.jpg
+*.png
+last_error.log
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
